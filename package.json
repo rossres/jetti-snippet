@@ -1,0 +1,26 @@
+{
+  "name": "@rossres/jetti-snippet",
+  "version": "1.0.0",
+  "description": "The Jetti browser snippet — MIT-licensed. The script that runs on customer websites during a Jetti review session.",
+  "license": "MIT",
+  "homepage": "https://jetti.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rossres/jetti-snippet.git"
+  },
+  "author": "Navamaco LLC",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.0",
+    "@types/node": "^20.10.0",
+    "jsdom": "^23.0.0",
+    "typescript": "^5.3.0",
+    "vitest": "^2.1.9"
+  }
+}
